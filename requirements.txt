@@ -1,0 +1,12 @@
+# 数学家爬虫项目依赖
+
+# 网页抓取
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# AI模型（Gemini）
+google-generativeai>=0.3.0
+openai>=1.0.0
+
+# SSL相关
+urllib3>=2.0.0
